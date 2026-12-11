@@ -1,1 +1,1 @@
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=ios#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%7C%20%5B%2ACIDR%5D%20VK
+vless://37b5eb96-b9c6-4fde-8679-029906c2c374@p2tun4.greewebservices.ir:2053?encryption=none&fp=chrome&pbk=ZlyoIAVvDFN8KARLfQv1-OHD2ivwIwNcZbcqY5Qz2Fo&security=reality&sid=fac9ca37589c58de&sni=www.aparat.com&type=tcp#%F0%9F%87%AE%F0%9F%87%B7%20Iran%200298
