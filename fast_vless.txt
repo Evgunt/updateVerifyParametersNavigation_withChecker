@@ -1,2 +1,2 @@
-vless://55bd4521-3f45-4749-9855-6f37d0140984@33999at.de22.hopnode.icu:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769&sni=33999at.de22.hopnode.icu#[977ms
+vless://c84c315a-30a1-4080-9db7-9a2bcdaf72b2@ug6luxsp.edgecdn.pro:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=HNWITFJIXnw95R_sAmdPPV80FJ-flx0CN9Nk7EO9WWE&sni=wl3.milas.top#0064
 vless://c84c315a-30a1-4080-9db7-9a2bcdaf72b2@ug6luxsp.edgecdn.pro:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=wl3.milas.top&fp=chrome&pbk=HNWITFJIXnw95R_sAmdPPV80FJ-flx0CN9Nk7EO9WWE&type=tcp&headerType=none#%F0%9F%87%B7%F0%9F%87%BA_%E4%BF%84%E7%BD%97%E6%96%AF%20%2824%29
