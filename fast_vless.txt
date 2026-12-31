@@ -1,1 +1,1 @@
-vless://06285b43-b428-4512-9e49-715154406d4a@escdn-a1.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=6Rsny92BIrTdJ5B-ulcFeBkVpMkRvhygYUKgqjyowGc&security=reality&sid=3934f1af744c49b9&sni=cache2-mad1.steamcontent.com&type=tcp#@proxy_online_net
+vmess://eyJhZGQiOiJkb2ctdHcua3VubHVuMDFkbnMuY29tIiwiaWQiOiI5NDY0Y2E0MC1kZDc1LTM3NDItYTYyOC1kOTMxYTlmNDEzYjIiLCJwb3J0IjoiMjEwMzYiLCJzY3kiOiJhdXRvIiwidiI6IjIiLCJuZXQiOiJyYXciLCJ0eXBlIjoibm9uZSIsInRscyI6Im5vbmUiLCJwcyI6Ilvwn4e58J+HvF0gW3ZtLW5vLXJhXSBbMjYxMjIyLTE0MjcwNS43ODRdIn0K?fp=chrome
